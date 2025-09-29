@@ -32,3 +32,11 @@ Task added successfully. No conflicts.
 Enter choice: 3
 07:00 - 08:00: Morning Exercise [High]
 09:00 - 10:00: Team Meeting [Medium]
+
+=== Astronaut Daily Schedule Organizer ===
+1. Add Task
+2. Remove Task
+3. View Tasks
+4. Exit
+Enter choice: 4
+Application exiting...
